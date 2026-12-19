@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "ghasthunter",
+  "version": "1.0.0",
+  "name": "Ghast Hunter",
+  "description": "Press G: finds ghasts, flies around walls (sprinting), kills them, eats gapples, refills magma, dumps loot in /ec.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["ghasthunter.GhastHunter"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
